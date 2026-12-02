@@ -198,6 +198,7 @@ generate_config() {
     reality-opts:
       public-key: $(yaml_quote "$R_PBK")
       short-id: $(yaml_quote "$R_SID")
+      support-x25519mlkem768: true
     client-fingerprint: chrome"
     else
         RELAY_NAME="Relay-Hy2-Hopping"
