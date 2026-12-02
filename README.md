@@ -22,6 +22,10 @@
 
 <sub><b>生产级 Clash (Mihomo v1.19.34) 客户端零泄露分流与家宽链式代理手册</b> — 零 DNS 泄露 Fake-IP 架构 · 官方二进制 <code>.mrs</code> 规则集 · <code>dialer-proxy</code> 家宽链式隔离覆写脚本与一键生成工具</sub>
 
+<br /><br />
+
+<img src="./clash_menu.png" alt="CatEacc vps-clash-runbook 终端菜单预览" width="760" />
+
 </div>
 
 > - **适用客户端**：Clash Verge Rev / Mihomo Party / FlClash / OpenClash (Meta 内核) / ShellCrash。
