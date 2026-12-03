@@ -17,7 +17,8 @@
   <a href="#二快速上手两步完成"><b>快速上手</b></a> ·
   <a href="https://github.com/CatEacc/vps-xray-runbook">Xray 服务端</a> ·
   <a href="https://github.com/CatEacc/vps-singbox-runbook">sing-box 服务端</a> ·
-  <a href="https://github.com/CatEacc/vps-linux-tuning">Linux 内核调优</a>
+  <a href="https://github.com/CatEacc/vps-linux-tuning">Linux 内核调优</a> ·
+  <a href="https://github.com/CatEacc/vps-ip-check">IP 体检与防泄漏规则</a>
 </p>
 
 <sub><b>生产级 Clash (Mihomo v1.19.34) 客户端零泄露分流与家宽链式代理手册</b> — 零 DNS 泄露 Fake-IP 架构 · 官方二进制 <code>.mrs</code> 规则集 · <code>dialer-proxy</code> 家宽链式隔离覆写脚本与一键生成工具</sub>
