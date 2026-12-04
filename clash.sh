@@ -25,26 +25,33 @@ WHITE="${ESC}[1;97m"
 DIM="${ESC}[38;5;245m"
 
 print_cateacc_logo() {
-    G1="${ESC}[38;5;171m"
-    G2="${ESC}[38;5;197m"
-    G3="${ESC}[38;5;208m"
-    G4="${ESC}[38;5;220m"
-    G5="${ESC}[38;5;154m"
-    G6="${ESC}[38;5;49m"
-    G7="${ESC}[38;5;51m"
-    awk -v c1="$G1" -v c2="$G2" -v c3="$G3" -v c4="$G4" -v c5="$G5" -v c6="$G6" -v c7="$G7" -v rs="$R" -v bd="$B" '
+    awk -v stops="217,70,239;244,63,94;249,115,22;250,204,21;163,230,53;45,212,191" -v esc="$ESC" -v rs="$R" -v bd="$B" '
+    BEGIN {
+        n = split(stops, arr, ";")
+        for (i = 1; i <= n; i++) {
+            split(arr[i], rgb, ",")
+            sr[i] = rgb[1]; sg[i] = rgb[2]; sb[i] = rgb[3]
+        }
+    }
     {
         line = $0
-        while (length(line) < 42) line = line " "
-        printf "  %s%s%s%s%s%s%s%s%s%s%s%s%s%s%s\n", \
-            bd c1, substr(line, 1, 6), \
-            c2, substr(line, 7, 6), \
-            c3, substr(line, 13, 6), \
-            c4, substr(line, 19, 6), \
-            c5, substr(line, 25, 6), \
-            c6, substr(line, 31, 6), \
-            c7, substr(line, 37, 6), \
-            rs
+        len = length(line)
+        printf "  %s", bd
+        for (j = 1; j <= len; j++) {
+            ch = substr(line, j, 1)
+            if (ch == " ") { printf " "; continue }
+            t = (j - 1) / 41.0
+            if (t > 1) t = 1
+            pos = t * (n - 1) + 1
+            idx = int(pos)
+            if (idx >= n) idx = n - 1
+            f = pos - idx
+            r = int(sr[idx] + (sr[idx+1] - sr[idx]) * f + 0.5)
+            g = int(sg[idx] + (sg[idx+1] - sg[idx]) * f + 0.5)
+            b = int(sb[idx] + (sb[idx+1] - sb[idx]) * f + 0.5)
+            printf "%s[38;2;%d;%d;%dm%s", esc, r, g, b, ch
+        }
+        printf "%s\n", rs
     }
     ' <<'BANNER'
    ______      __  ______               
@@ -116,11 +123,11 @@ if [ -z "$MODE" ]; then
     print_cateacc_logo
     printf '\n'
     printf "  ${CYAN}猫e/acc (CatEacc)${R} ${DIM}· Clash (Mihomo ${MIHOMO_VERSION}) 一键配置与部署脚本${R}\n"
-    printf "  ${GREEN}──────────────────────────────────────────────────────────${R}\n"
+    printf "  ${ESC}[38;2;250;204;21m──────────────────────────────────────────────────────────────────${R}\n"
     printf "  ${SKY}System:${R}   ${GREEN}${OS_INFO} (${ARCH_INFO})${R}\n"
     printf "  ${SKY}GitHub:${R}   ${CYAN}https://github.com/CatEacc/vps-clash-runbook${R}\n"
     printf "  ${SKY}Channel:${R}  ${CYAN}https://t.me/CatCryptoMaster${R}\n"
-    printf "  ${GREEN}──────────────────────────────────────────────────────────${R}\n\n"
+    printf "  ${ESC}[38;2;250;204;21m──────────────────────────────────────────────────────────────────${R}\n\n"
     printf "  ${WHITE}请选择功能：${R}\n"
     printf "  ${GREEN}[1]${R} ${WHITE}一键生成 Mihomo config.yaml 配置文件${R} ${CYAN}★ 推荐 · 零缩进报错${R}\n"
     printf "      ${DIM}交互式填入前置节点 (REALITY Vision / Hy2) + 可选家宽链式代理 (SS-2022)${R}\n"
