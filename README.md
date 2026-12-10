@@ -12,6 +12,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-%E7%8C%ABe%2Facc-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/CatCryptoMaster)
 
 <p>
+  <a href="README_EN.md"><b>English</b></a> ·
   <a href="#小白一键脚本生成零报错配置--linux-软路由一键装-mihomo"><b>一键生成器</b></a> ·
   <a href="#一服务端协议与-mihomo-客户端兼容性速查"><b>协议兼容表</b></a> ·
   <a href="#二快速上手两步完成"><b>快速上手</b></a> ·
