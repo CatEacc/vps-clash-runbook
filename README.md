@@ -1,6 +1,6 @@
 # 介绍
 
-超稳的 Clash / Mihomo 零泄露配置与家宽链式分流脚本；支持 Fake-IP 防漏 DNS、官方 mrs 规则集与 dialer-proxy 中转
+最好用的 Clash / Mihomo 零泄露配置脚本，支持家宽链式代理与官方 mrs 规则集
 
 # 特点
 
