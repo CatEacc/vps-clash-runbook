@@ -4,15 +4,21 @@
 
 # 特点
 
-- 一键生成零缩进报错 mihomo-config.yaml
-- 支持 Linux / 软路由一键装官方 Mihomo
+- 快速生成 (零缩进报错 mihomo-config.yaml)
+- 无敌好用
+- 零学习成本
+- 简化所有流程
+- 一键在 Linux / 软路由安装官方 Mihomo
 - 兼容 Clash Verge Rev / Mihomo Party / FlClash / OpenClash
 - 原生支持 VLESS-REALITY Vision / Hy2 / SS-2022
 - 内置 dialer-proxy 链式中转家宽架构
+- 前置故障自动切备、后端家宽 IP 零漂移
 - 零 DNS 泄露 Fake-IP 严格分流 (respect-rules)
 - 全量官方二进制 .mrs 规则集 (内存降 80%+)
 - 可选全局屏蔽 UDP 443 QUIC 保护家宽光猫
 - 提供 config.yaml 完整模板与 override.js 覆写脚本
+- 100% 明文可审计
+- 还有更多...
 
 # 设计理念
 
@@ -26,7 +32,7 @@
 
 门户与在线防漏自检：https://cateacc.github.io/
 
-配置文件：[config.yaml](config.yaml) · [override.js](override.js) · [English](README_EN.md)
+配置文件：[config.yaml](config.yaml) · [override.js](override.js) · [English](docs/README_EN.md)
 
 原生双 ISP 家宽（美国 ATT / Verizon / 台湾 HiNet，合租/独享按需定制，私信看实测与报价）：https://t.me/yuanshenSHBot
 
