@@ -10,6 +10,7 @@
 [![CI Check](https://github.com/CatEacc/vps-clash-runbook/actions/workflows/ci.yml/badge.svg)](https://github.com/CatEacc/vps-clash-runbook/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 [![Telegram](https://img.shields.io/badge/Telegram-%E7%8C%ABe%2Facc-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/CatCryptoMaster)
+[![原生家宽咨询](https://img.shields.io/badge/%E5%8E%9F%E7%94%9F%E5%AE%B6%E5%AE%BD%E5%92%A8%E8%AF%A2-%40yuanshenSHBot-10b981?style=flat-square&logo=telegram&logoColor=white)](https://t.me/yuanshenSHBot)
 
 <p>
   <a href="README_EN.md"><b>English</b></a> ·
@@ -137,6 +138,13 @@ proxies:
    - **切勿同时开启两个代理软件的 TUN**（如同时开 v2rayN TUN 和 Clash TUN 会直接引发路由死循环）。
 3. **保护家宽光猫状态表（拒绝 UDP 443 QUIC）**：
    - `config.yaml` 内置 `AND,((NETWORK,UDP),(DST-PORT,443)),REJECT`（默认注释，使用 AT&T / Spectrum 驻地光猫家宽时取消注释即可），浏览器会自动无感回退 `TCP 443`，延迟更稳且不打满光猫 `8,192` 连接表。
+
+---
+
+## 懒得自己配中转 + 找干净家宽？
+
+如果你不想折腾前置优化机 + 后端落地链式配置，可以直接使用作者自营的 **LooriHost 原生双 ISP 住宅家宽**（美国 **ATT / Verizon**、台湾 **HiNet** 落地 + **DMIT CN2 GIA** 双线主备中转，Clash / 小火箭 / v2rayN 一键订阅开箱即用，**合租 / 独享按需定制，私信客服看实测与报价**）：
+- **私信客服**：[`@yuanshenSHBot`](https://t.me/yuanshenSHBot) ｜ **TG 频道**：[`@CatCryptoMaster`](https://t.me/CatCryptoMaster) ｜ **交流群**：[`@loorigroup`](https://t.me/loorigroup)
 
 ---
 
