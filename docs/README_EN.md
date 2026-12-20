@@ -26,7 +26,7 @@
 
 ## Quick Start
 
-Compatible with **Clash Verge Rev**, **Mihomo Party**, **FlClash**, **OpenClash (Meta)**, and **ShellCrash**.
+Compatible with **FlClash**, **Mihomo Party**, **OpenClash (Meta)**, and **ShellCrash**.
 
 Run the interactive generator (or install Mihomo v1.19.34 as a `systemd` service on Linux/soft-routers):
 
@@ -36,7 +36,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/ma
 
 Or use the ready-to-import files directly:
 - [`config.yaml`](config.yaml): Standalone Mihomo config template (fill in your node IP, UUID, and keys).
-- [`override.js`](override.js): Global JavaScript override for Clash Verge Rev / Mihomo Party to inject zero-leak DNS and AI/residential routing into any existing subscription.
+- [`override.js`](override.js): Global JavaScript override for FlClash / Mihomo Party to inject zero-leak DNS and AI/residential routing into any existing subscription.
 
 ---
 
@@ -52,11 +52,11 @@ Or use the ready-to-import files directly:
 
 ## FAQ
 
-### Which server protocols work best with Mihomo / Clash Verge Rev?
+### Which server protocols work best with Mihomo / FlClash?
 `VLESS + TCP + REALITY (xtls-rprx-vision)` and `Hysteria2` (with certificate fingerprint pinning) have the best compatibility and lowest overhead in Mihomo. Note that Xray-exclusive `VLESS Encryption` requires Xray-based clients (such as v2rayN / Shadowrocket) rather than Mihomo.
 
 ### Why use `override.js` instead of editing subscriptions manually?
-Subscriptions overwrite manual edits whenever they refresh. Applying [`override.js`](override.js) in Clash Verge Rev or Mihomo Party keeps your zero-DNS-leak Fake-IP setup and AI/residential routing rules intact across every subscription update.
+Subscriptions overwrite manual edits whenever they refresh. Applying [`override.js`](override.js) in FlClash or Mihomo Party keeps your zero-DNS-leak Fake-IP setup and AI/residential routing rules intact across every subscription update.
 
 ---
 
