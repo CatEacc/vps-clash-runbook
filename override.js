@@ -1,5 +1,5 @@
 /**
- * CatEacc Mihomo (Clash Verge Rev / Mihomo Party) 全局扩展覆写脚本
+ * CatEacc Mihomo (FlClash / Mihomo Party) 全局扩展覆写脚本
  * 仓库: https://github.com/CatEacc/vps-clash-runbook
  * 功能: 给任意现有订阅（兼容 proxies 与 proxy-providers）自动注入零泄露 Fake-IP DNS + 官方 mrs 规则集 + AI/流媒体专属分流 + 可选禁 QUIC
  */
@@ -270,9 +270,16 @@ function main(config) {
     const rules = [
       "RULE-SET,private_domain,DIRECT",
       "RULE-SET,private_ip,DIRECT,no-resolve",
+      ...(BLOCK_QUIC ? ["AND,((NETWORK,UDP),(DST-PORT,443)),REJECT"] : []),
       "RULE-SET,openai,🤖 AI 平台",
       "RULE-SET,anthropic,🤖 AI 平台",
       "RULE-SET,gemini,🤖 AI 平台",
+      "DOMAIN-SUFFIX,challenges.cloudflare.com,🤖 AI 平台",
+      "DOMAIN-SUFFIX,hcaptcha.com,🤖 AI 平台",
+      "DOMAIN-SUFFIX,arkoselabs.com,🤖 AI 平台",
+      "DOMAIN-SUFFIX,recaptcha.net,🤖 AI 平台",
+      "DOMAIN-SUFFIX,stripe.com,🤖 AI 平台",
+      "DOMAIN-SUFFIX,stripe.network,🤖 AI 平台",
       "RULE-SET,netflix,🎬 海外流媒体",
       "RULE-SET,tiktok,🎬 海外流媒体",
       "RULE-SET,youtube,🌐 默认代理",
@@ -281,9 +288,6 @@ function main(config) {
       "RULE-SET,cn_ip,DIRECT,no-resolve",
       "MATCH,🐟 漏网之鱼",
     ];
-    if (BLOCK_QUIC) {
-      rules.unshift("AND,((NETWORK,UDP),(DST-PORT,443)),REJECT");
-    }
     config.rules = rules;
   }
 
