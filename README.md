@@ -9,7 +9,7 @@
 - 零学习成本
 - 简化所有流程
 - 一键在 Linux / 软路由安装官方 Mihomo
-- 兼容 Clash Verge Rev / Mihomo Party / FlClash / OpenClash
+- 兼容 FlClash / Clash Party / Mihomo / OpenClash
 - 原生支持 VLESS-REALITY Vision / Hy2 / SS-2022
 - 内置 dialer-proxy 链式中转家宽架构
 - 前置故障自动切备、后端家宽 IP 零漂移
@@ -44,6 +44,13 @@
 bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/clash.sh)
 ```
 
+# 分流模板与覆写直链
+
+采用「国内直连 + AI / 流媒体强制锁代理 + 漏网兜底走代理」白名单分流，绝不拿国内 IP 试探直连海外站点：
+
+- **完整配置模板**：[config.yaml](config.yaml)（直链：`https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml`）
+- **订阅全局覆写脚本**：[override.js](override.js)（直链：`https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/override.js`）
+
 # 帮助
 
 ```text
@@ -51,7 +58,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/ma
 
   方式 1 (脚本生成):   运行 clash.sh 填入前置节点与可选家宽落地，一键吐出 mihomo-config.yaml
   方式 2 (直接模板):   下载 config.yaml 替换 proxies 节点信息后导入客户端
-  方式 3 (现有订阅):   将 override.js 粘贴进 Clash Verge Rev / Mihomo Party 扩展脚本
+  方式 3 (现有订阅):   将 override.js 粘贴进 FlClash / Clash Party / Mihomo 覆写脚本
 
 推荐协议优先级 (Mihomo v1.19+):
   1. VLESS + raw + REALITY + Vision    主力前置机 / 极致低延迟
