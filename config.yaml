@@ -209,10 +209,16 @@ rules:
   - RULE-SET,private_domain,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
 
-  # 2. AI 平台精准走纯净住宅家宽出口
+  # 2. AI 平台与风控验证/支付精准走纯净住宅家宽出口（防 IP 分裂）
   - RULE-SET,openai,🤖 AI 平台
   - RULE-SET,anthropic,🤖 AI 平台
   - RULE-SET,gemini,🤖 AI 平台
+  - DOMAIN-SUFFIX,challenges.cloudflare.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,hcaptcha.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,arkoselabs.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,recaptcha.net,🤖 AI 平台
+  - DOMAIN-SUFFIX,stripe.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,stripe.network,🤖 AI 平台
 
   # 3. 流媒体分流
   - RULE-SET,netflix,🎬 海外流媒体
