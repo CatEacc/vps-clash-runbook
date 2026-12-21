@@ -2,6 +2,8 @@
 
 最好用的 Clash / Mihomo 零泄露配置脚本，支持家宽链式代理与官方 mrs 规则集
 
+![vps-clash-runbook 零泄露 Fake-IP 与家宽链式覆写实拍](docs/clash_preview.png)
+
 # 特点
 
 - 快速生成 (零缩进报错 mihomo-config.yaml)
