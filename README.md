@@ -2,6 +2,8 @@
 
 最好用的 Clash / Mihomo 零泄露配置脚本，支持家宽链式代理与官方 mrs 规则集
 
+> **自建机房推荐（含 AFF 官网同价）**：[搬瓦工 BandwagonHost（优惠码 `BWHCGLUKKB` 立减 6.77%）](https://bandwagonhost.com/aff.php?aff=86554) · [DMIT 美西 / 亚太三网优化](https://www.dmit.io/aff.php?aff=27495)
+
 ![vps-clash-runbook 零泄露 Fake-IP 与家宽链式覆写实拍](docs/clash_preview.png)
 
 # 特点
