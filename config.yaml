@@ -219,6 +219,11 @@ rules:
   - DOMAIN-SUFFIX,recaptcha.net,🤖 AI 平台
   - DOMAIN-SUFFIX,stripe.com,🤖 AI 平台
   - DOMAIN-SUFFIX,stripe.network,🤖 AI 平台
+  # Persona KYC 与 FingerprintJS Pro 反欺诈探针（放行防去广告规则误杀导致验证秒拒）
+  - DOMAIN-SUFFIX,withpersona.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,fpcdn.io,🤖 AI 平台
+  - DOMAIN-SUFFIX,fptls.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,fpjs.io,🤖 AI 平台
 
   # 3. 流媒体分流
   - RULE-SET,netflix,🎬 海外流媒体
