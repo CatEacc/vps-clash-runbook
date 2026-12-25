@@ -1,3 +1,6 @@
+> [!NOTE]
+> **规则维护迁移公告**：四端（v2rayN / Shadowrocket 小火箭 / Mihomo / Clash）AI 防封分流规则已统一收口至主库 [**CatEacc/vps-ip-check**](https://github.com/CatEacc/vps-ip-check) 持续维护。本仓库保留原有 `override.js`、`config.yaml`、`clash.sh` 与 `shadowrocket.conf` 直链不断链，老用户可继续正常使用，新配置请直接前往 [`CatEacc/vps-ip-check`](https://github.com/CatEacc/vps-ip-check)。
+
 # 介绍
 
 **Clash / Mihomo & Shadowrocket（小火箭）** 零 DNS 泄露配置生成脚本与防封规则模板，原生支持 **前置中转 + 家宽落地链式代理（`dialer-proxy`）**，兼容 `FlClash` / `Clash Party` / `Mihomo` / `OpenClash` / `Shadowrocket`。
