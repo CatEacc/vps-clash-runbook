@@ -439,6 +439,16 @@ ${QUIC_RULE}
   - RULE-SET,openai,🤖 AI 平台
   - RULE-SET,anthropic,🤖 AI 平台
   - RULE-SET,gemini,🤖 AI 平台
+  - DOMAIN-SUFFIX,challenges.cloudflare.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,hcaptcha.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,arkoselabs.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,recaptcha.net,🤖 AI 平台
+  - DOMAIN-SUFFIX,stripe.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,stripe.network,🤖 AI 平台
+  - DOMAIN-SUFFIX,withpersona.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,fpcdn.io,🤖 AI 平台
+  - DOMAIN-SUFFIX,fptls.com,🤖 AI 平台
+  - DOMAIN-SUFFIX,fpjs.io,🤖 AI 平台
   - RULE-SET,netflix,🎬 海外流媒体
   - RULE-SET,tiktok,🎬 海外流媒体
   - RULE-SET,youtube,🌐 默认代理
