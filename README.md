@@ -1,6 +1,6 @@
 # 介绍
 
-**Clash / Mihomo** 零 DNS 泄露配置生成脚本与官方 `.mrs` 规则模板，原生支持 **前置中转 + 家宽落地链式代理（`dialer-proxy`）**，兼容 `FlClash` / `Clash Party` / `Mihomo` / `OpenClash`。
+**Clash / Mihomo & Shadowrocket（小火箭）** 零 DNS 泄露配置生成脚本与防封规则模板，原生支持 **前置中转 + 家宽落地链式代理（`dialer-proxy`）**，兼容 `FlClash` / `Clash Party` / `Mihomo` / `OpenClash` / `Shadowrocket`。
 
 ![vps-clash-runbook 零泄露 Fake-IP 与家宽链式覆写实拍](docs/clash_preview.png)
 
@@ -21,6 +21,11 @@ bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/ma
 **方式 C：手写党直接拿完整模板替换 `proxies` 节点：**
 
 - 完整模板直链：`https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml`（查看源码：[config.yaml](config.yaml)）
+
+**方式 D：iPhone / iPad 小火箭（Shadowrocket）零泄露配置与规则集：**
+
+- 完整防漏配置直链（小火箭 -> 配置 -> 右上角 `+` -> 粘贴链接 -> 使用配置）：`https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/shadowrocket.conf`（源码：[shadowrocket.conf](shadowrocket.conf)）
+- 也可单独引用规则集：AI + KYC 高优白名单 [rules/ai-antileak.list](rules/ai-antileak.list) · WebRTC STUN 防护 [rules/webrtc-guard.list](rules/webrtc-guard.list)（注：iPhone 建议同时关闭 Wi-Fi 详情里的「限制 IP 地址跟踪」）
 
 > 还没买 VPS？自建机房推荐（含 AFF 官网同价）：[搬瓦工 BandwagonHost（优惠码 `BWHCGLUKKB` 立减 6.77%）](https://bandwagonhost.com/aff.php?aff=86554) · [DMIT 美西 / 亚太三网优化](https://www.dmit.io/aff.php?aff=27495)
 >
@@ -45,7 +50,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/ma
 
 # 文档与在线工具
 
-- **核心配置文件**：[config.yaml](config.yaml) · [override.js](override.js)
+- **核心配置文件**：[config.yaml](config.yaml) · [override.js](override.js) · [shadowrocket.conf](shadowrocket.conf) · [rules/ai-antileak.list](rules/ai-antileak.list)
 - **30 秒客户端上手指南**：[https://cateacc.github.io/start.html](https://cateacc.github.io/start.html)
 - **开源总门户与 100 分在线自检**：[https://cateacc.github.io/](https://cateacc.github.io/) · [在线防漏自检](https://cateacc.github.io/check.html)
 - **多语言文档**：[English](docs/README_EN.md)
