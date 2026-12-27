@@ -18,7 +18,7 @@
   <a href="https://cateacc.github.io/"><b>Portal</b></a>
 </p>
 
-<sub><b>Production Clash / Mihomo (v1.19.34) zero-DNS-leak routing & residential-proxy chaining runbook</b> — Fake-IP architecture with <code>respect-rules: true</code>, official binary <code>.mrs</code> rulesets, <code>dialer-proxy</code> chaining for clean AI / streaming residential exits, plus interactive YAML generator and <code>override.js</code> script.</sub>
+<sub><b>Clash / Mihomo (v1.19.34) zero-DNS-leak routing & residential-proxy chaining runbook</b> — Fake-IP architecture with <code>respect-rules: true</code>, official binary <code>.mrs</code> rulesets, <code>dialer-proxy</code> chaining for clean AI / streaming residential exits, plus interactive YAML generator and <code>override.js</code> script.</sub>
 
 </div>
 
@@ -42,7 +42,7 @@ Or use the ready-to-import files directly:
 
 ## Key Features
 
-1. **Seamless Server Pairing**: Works out of the box with single-line Clash/Mihomo YAML nodes exported by [vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook) and [vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook) (`VLESS REALITY Vision`, `Hysteria2` with `ports` hopping & `fingerprint`/`pinSHA256`, `Shadowsocks-2022`).
+1. **Direct Server Pairing**: Works out of the box with single-line Clash/Mihomo YAML nodes exported by [vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook) and [vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook) (`VLESS REALITY Vision`, `Hysteria2` with `ports` hopping & `fingerprint`/`pinSHA256`, `Shadowsocks-2022`).
 2. **Client-Side `dialer-proxy` Chaining**: Route high-speed datacenter relays into clean dual-ISP residential exit nodes so AI (`OpenAI`, `Claude`, `Gemini`) and streaming traffic use pure residential IPs while normal browsing stays fast on datacenter nodes.
 3. **Zero-DNS-Leak Fake-IP Architecture**: Strictly separates `proxy-server-nameserver`, `default-nameserver`, and `nameserver` with `respect-rules: true` to prevent local DNS leaks from polluting residential IP reputation.
 4. **Official Binary `.mrs` Rulesets**: Uses MetaCubeX official `.mrs` binary rulesets (~80% lower memory footprint and near-instant startup compared to legacy YAML rules).

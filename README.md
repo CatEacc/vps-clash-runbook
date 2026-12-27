@@ -37,7 +37,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/ma
 ### 第 2 步：导入客户端并开启防漏设置
 
 - 把生成的 `mihomo-config.yaml` 导入 `FlClash` / `Clash Party` / `OpenClash`，默认已内置 **Fake-IP 零 DNS 泄露** 与 **白名单分流（国内直连、AI 与流媒体强锁代理、漏网兜底走代理）**。
-- 如果你有后端住宅家宽节点，脚本会自动用 `dialer-proxy` 指向前置策略组——前置中转机挂了会自动切备用前置，后端家宽出口 IP 纹丝不动。
+- 如果你有后端住宅家宽节点，脚本会自动用 `dialer-proxy` 指向前置策略组；前置中转机挂了会自动切备用前置，后端家宽出口 IP 保持不变。
 
 ### 第 3 步：跑一次在线防漏自检确认生效
 
